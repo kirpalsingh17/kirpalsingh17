@@ -8,15 +8,9 @@
   <a href="https://www.linkedin.com/in/kirpalsingh17/">LinkedIn</a>
 </p>
 
-I lead cross-functional teams from discovery to launch and stay hands-on with architecture, prototypes, and code. Over 13 years in tech, I’ve worked across applied AI, SaaS, and e-commerce.
+## About me
 
-## Selected work
-
-**[Contesimal](https://kirpalsingh17.vercel.app/projects/contesimal)** · Applied AI  
-As a founding team member and Technical Project Manager, I helped take an AI content platform from concept to launch. I led delivery and prototyped how customers could turn existing content libraries into material ready for review and publishing.
-
-**[Renovation Brands](https://kirpalsingh17.vercel.app/projects/renovation-brands)** · Technical delivery  
-I led checkout modernization and storefront performance work for a Shopify platform spanning 11 brands and more than a million products.
+I’m Kirpal Singh, a Technical Project Manager focused on applied AI, based in Chandigarh, India. I have a software engineering background and 13+ years in tech across AI, SaaS, and e-commerce. I lead cross-functional teams from discovery to launch and stay hands-on with architecture and prototyping.
 
 ## Explore the code
 
