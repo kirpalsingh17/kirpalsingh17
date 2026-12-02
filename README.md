@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-still.png">
-    <img src="assets/profile-motion-loop.webp" alt="Kirpal Singh · Technical Project Manager and Applied AI PM" width="900">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-headline-still.png">
+    <img src="assets/profile-headline-loop.webp" alt="From Building Software to Leading Products. Technical Project Manager · Applied AI PM" width="900">
   </picture>
 </p>
 
